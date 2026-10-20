@@ -1,0 +1,6 @@
+{
+  "name": "AetherPen 3D — Spatial S Pen Studio",
+  "description": "Tilt Brush-inspired 3D spatial drawing and sculpting studio engineered for tablets, styluses, and S Pen Plus with pressure-sensitive ribbons, volumetric tubes, radial symmetry, and dynamic depth planes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
